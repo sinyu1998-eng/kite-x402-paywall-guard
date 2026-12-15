@@ -21,6 +21,16 @@ All notable changes to this project are documented here. Format follows Keep a C
 - 演示链路为模拟：HMAC 自签 + 进程内 nonce 去重，不产生链上转账；
   生产验签与结算仍由 `src/facilitator.js` 完成，两者刻意分离。
 
+## [0.1.1] - 2026-12-15
+
+### Maintenance
+- Refresh published maintenance status and repository metadata for the KiteAI developer program review.
+- Add `docs/ACTIVITY.md` with a verifiable activity snapshot and public links for reviewers.
+- No changes to payment-proof verification, network registry, CLI commands or public API; the 17 tests remain the reference.
+
+### Notes
+- Testnet remains the default. No wallet private keys are included in this repository.
+
 ## [0.1.0] - 2026-11-19
 
 ### Added
