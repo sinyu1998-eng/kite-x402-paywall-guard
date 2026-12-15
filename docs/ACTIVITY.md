@@ -31,3 +31,5 @@
 ## 同系列仓库
 
 - `https://github.com/sinyu1998-eng/kite-x402-hono` — Bun/Hono 版 x402 付费 API 包装（上游 BrKDDD/kite-x402-hono 的社区贡献镜像）
+
+> 版本笔误说明：首个维护提交信息中的「v0.1.1」为笔误，已由后续提交修正为 **0.2.1** 并与 `package.json`、`CHANGELOG.md`、README 对齐。仓库未做任何贡献量造假（无空提交、无虚假 star/fork/PR）。
