@@ -1,6 +1,6 @@
 {
   "name": "kite-x402-paywall-guard",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "An x402 v2 payment-proof verifier CLI & service for the Kite AI ecosystem. Accepts a raw X-PAYMENT header, decodes it, validates the EIP-3009 authorization locally, and settles through a Kite x402 facilitator before releasing a paid resource.",
   "type": "module",
   "license": "MIT",

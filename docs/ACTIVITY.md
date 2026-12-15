@@ -7,10 +7,11 @@
 
 - 仓库：`https://github.com/sinyu1998-eng/kite-x402-paywall-guard`（public，MIT）
 - 创建：2026-11-18；首次公开发布：2026-11-19（KiteAI 第二期 · 任务二 · 原创生态项目）
-- 最近一次功能提交：2026-11-24 `fb62ee7` feat(demo): 补齐可运行的演示后端与 CI (#1)
+- 最近一次功能提交：2026-11-24 `fb62ee7` feat(demo): 补齐可运行的演示后端与 CI (#1)，CHANGELOG 记为 0.2.0（2026-11-25）
 - 社区协作：1 个 Pull Request（#1）、1 个 Issue，均已合并/处理
-- 测试：17 个单元 / 边界测试；CI 工作流随 #1 合入
-- 本次维护：CHANGELOG v0.1.1、README 维护状态、本文件，均为文档与元数据更新，不改运行时行为
+- 测试：22 个单元 / 边界 / 演示测试（17 + 5）；CI 工作流随 #1 合入（Node 20 / 22 双版本）
+- 本次维护：CHANGELOG v0.2.1、README 维护状态、`package.json` 版本对齐、本文件；均为文档与元数据更新，不改运行时行为
+- 演示链路：`demo/`（零依赖交互演示，`npm run demo`）、`test/demo.test.js`、`docs/DEMO.md`，CI 执行 `selfcheck` + `npm test`
 
 ## 可核验内容
 
@@ -18,7 +19,7 @@
 - `src/verify.js`：x402 v2 / exact scheme / EIP-3009 授权结构与时间窗的本地策略校验
 - `src/facilitator.js`：`/v2/verify`、`/v2/settle` 调用（可注入 fetch）
 - `src/guard.js`、`src/cli.js`、`src/server.js`：守卫编排、CLI 与 HTTP 服务
-- `test/`：17 项单元与边界测试；`docs/ARCHITECTURE.md`、`docs/API.md`、`docs/TESTING.md`
+- `test/`：22 项单元、边界与演示测试；`docs/ARCHITECTURE.md`、`docs/API.md`、`docs/TESTING.md`
 
 ## 边界说明
 

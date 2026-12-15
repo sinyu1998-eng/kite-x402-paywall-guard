@@ -1,6 +1,6 @@
 # kite-x402-paywall-guard
 
-> **维护状态 / Maintenance**：2026-12-15 已更新（v0.1.1 维护版本，支付校验逻辑与公开 API 不变）。活跃度与可核验记录见 [docs/ACTIVITY.md](docs/ACTIVITY.md)。
+> **维护状态 / Maintenance**：2026-12-15 已更新（v0.2.1 维护版本，支付校验逻辑与公开 API 不变）。活跃度与可核验记录见 [docs/ACTIVITY.md](docs/ACTIVITY.md)。
 
 一个面向 **Kite AI 生态**的 x402 v2 支付凭证校验与结算守卫。以 CLI 和 HTTP 服务两种形态，接收原始的 `X-PAYMENT` 请求头，先在本地做零网络调用的**结构 / 策略校验**（挡掉畸形和越权 payload），再通过 Kite 的 x402 facilitator 完成**签名验证与链上结算**，确认付款后才放行付费资源。
 
